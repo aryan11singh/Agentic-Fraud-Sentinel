@@ -126,7 +126,7 @@ def explainer_node(state: FraudDetectionState) -> dict:
 
         return {
             "explanation_text": explanation_text,
-            "shap_probability": explanation,
+            "shap_explanation": explanation,
         }
 
     except Exception as e:
